@@ -20,6 +20,13 @@ function whatsappLink(message) {
   return `https://wa.me/${WHATSAPP_PHONE}?text=${encodeURIComponent(message)}`;
 }
 
+export const metadata = {
+  title: "Activities & Sightseeing",
+  description:
+    "Enjoy bonfire, trekking, jeep safari, and local sightseeing near Rest-O-Green Munnar.",
+  alternates: { canonical: "/activities" },
+};
+
 export default async function ActivitiesPage() {
   await connection();
   const activities = await getListings("Activity");

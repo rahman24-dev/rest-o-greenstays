@@ -20,6 +20,13 @@ function whatsappLink(message) {
   return `https://wa.me/${WHATSAPP_PHONE}?text=${encodeURIComponent(message)}`;
 }
 
+export const metadata = {
+  title: "Stays & Packages",
+  description:
+    "Explore peaceful nature stays, cottages, and group packages at Rest-O-Green Munnar with scenic views and easy WhatsApp booking.",
+  alternates: { canonical: "/stays" },
+};
+
 export default async function StaysPage() {
   await connection();
   const stays = await getListings("Stay");

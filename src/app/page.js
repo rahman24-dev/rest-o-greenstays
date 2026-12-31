@@ -16,6 +16,25 @@ import ListingCard from "@/components/ListingCard";
 import PackagePDF from "@/components/PackagePDF";
 import Reveal from "@/components/Reveal";
 
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@type": "LodgingBusiness",
+  name: "Rest-O-Green Munnar",
+  description:
+    "Scenic nature stay and resort in Munnar, Kerala offering comfortable rooms, activities, and instant WhatsApp booking.",
+  url: "https://yourdomain.com",
+  telephone: "+91XXXXXXXXXX", // Client's real phone number
+  address: {
+    "@type": "PostalAddress",
+    streetAddress: "Your Street / Area in Munnar",
+    addressLocality: "Munnar",
+    addressRegion: "Kerala",
+    postalCode: "685612",
+    addressCountry: "IN",
+  },
+  priceRange: "₹₹",
+};
+
 export const instant = false;
 
 const WHATSAPP_PHONE = "91XXXXXXXXXX";
@@ -94,6 +113,11 @@ export default async function Home() {
   ];
 
   return (
+    <>
+    <script
+      type="application/ld+json"
+      dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+    />
     <main className="min-h-screen overflow-x-clip bg-white text-[#064734]">
       {/* Hero */}
       <section
@@ -383,5 +407,6 @@ export default async function Home() {
         </a>
       </div>
     </main>
+    </>
   );
 }

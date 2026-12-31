@@ -20,6 +20,13 @@ function whatsappLink(message) {
   return `https://wa.me/${WHATSAPP_PHONE}?text=${encodeURIComponent(message)}`;
 }
 
+export const metadata = {
+  title: "Rooms & Pricing",
+  description:
+    "Check out comfortable deluxe, family, and honeymoon rooms at Rest-O-Green Munnar with mountain views and modern amenities.",
+  alternates: { canonical: "/rooms" },
+};
+
 export default async function RoomsPage() {
   await connection();
   const rooms = await getListings("Room");
