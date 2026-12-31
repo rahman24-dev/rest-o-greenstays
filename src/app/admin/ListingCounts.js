@@ -4,10 +4,6 @@ import { ArrowUpRight, BedDouble, Compass, Hotel } from "lucide-react";
 import connectDB from "@/lib/mongodb";
 import Listing from "@/models/Listing";
 
-/*
-  Save as: app/admin/ListingCounts.js
-  Fonts: Fraunces (numbers, titles), Newsreader (body)
-*/
 
 const display = "font-[family-name:var(--font-fraunces)]";
 

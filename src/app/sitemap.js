@@ -1,5 +1,5 @@
 export default function sitemap() {
-  const baseUrl = "https://yourdomain.com"; // Replace with your live domain
+  const baseUrl = "https://restogreenstays.com"; // Replace with your live domain
 
   return [
     {

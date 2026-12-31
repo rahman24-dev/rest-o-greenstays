@@ -4,10 +4,7 @@ import { useState } from "react";
 import { useRouter } from "next/navigation";
 import { Loader2, LogOut } from "lucide-react";
 
-/*
-  Save as: app/admin/LogoutButton.js
-  Fonts: Fraunces (button label)
-*/
+
 
 const display = "font-[family-name:var(--font-fraunces)]";
 

@@ -17,7 +17,7 @@ const newsreader = Newsreader({
 });
 
 export const metadata = {
-  metadataBase: new URL("https://yourdomain.com"), // Replace with your live domain
+  metadataBase: new URL("https://restogreenstays.com"), // Replace with your live domain
   title: {
     default: "Rest-O-Green Munnar | Best Nature Stay & Resort in Munnar",
     template: "%s | Rest-O-Green Munnar", 
@@ -42,7 +42,7 @@ export const metadata = {
     title: "Rest-O-Green Munnar | Scenic Nature Stay & Resort",
     description:
       "Escape to the hills at Rest-O-Green Munnar. Check out our rooms, stays, activities, and instant WhatsApp booking.",
-    url: "https://yourdomain.com",
+    url: "https://restogreenstays.com",
     siteName: "Rest-O-Green Munnar",
     images: [
       {

@@ -22,8 +22,8 @@ const jsonLd = {
   name: "Rest-O-Green Munnar",
   description:
     "Scenic nature stay and resort in Munnar, Kerala offering comfortable rooms, activities, and instant WhatsApp booking.",
-  url: "https://yourdomain.com",
-  telephone: "+91XXXXXXXXXX", // Client's real phone number
+  url: "https://restogreenstays.com",
+  telephone: "+916282097595", // Client's real phone number
   address: {
     "@type": "PostalAddress",
     streetAddress: "Your Street / Area in Munnar",
@@ -32,12 +32,12 @@ const jsonLd = {
     postalCode: "685612",
     addressCountry: "IN",
   },
-  priceRange: "₹₹",
+  priceRange: "₹1999",
 };
 
 export const instant = false;
 
-const WHATSAPP_PHONE = "91XXXXXXXXXX";
+const WHATSAPP_PHONE = "916282097595";
 
 const display = "font-[family-name:var(--font-fraunces)]";
 

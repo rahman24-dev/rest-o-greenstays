@@ -5,6 +5,6 @@ export default function robots() {
       allow: "/",
       disallow: ["/admin", "/api/"], 
     },
-    sitemap: "https://yourdomain.com/sitemap.xml",
+    sitemap: "https://restogreenstays.com/sitemap.xml",
   };
 }
