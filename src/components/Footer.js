@@ -1,6 +1,6 @@
 import Link from "next/link";
 import Image from "next/image";
-import { Mail, MapPin, Phone } from "lucide-react";
+import { Lock, Mail, MapPin, Phone } from "lucide-react";
 
 
 const WHATSAPP_PHONE = "+916282097595";
@@ -10,7 +10,7 @@ const PHONE_HREF = "tel:+916282097595";
 const EMAIL = "restogreenstays@gmail.com";
 const ADDRESS = "Suriyanelli,Munnar,Kerala,India";
 const FACEBOOK_URL = "https://facebook.com/your-page";
-const INSTAGRAM_URL = "https://instagram.com/your-page";
+const INSTAGRAM_URL = "https://www.instagram.com/rest_o_green_stays?avpt=MThzYmtraG5xMzN3cQ==";
 
 const MAP_EMBED =
   "https://www.google.com/maps?q=Munnar,+Kerala,+India&output=embed";
@@ -241,6 +241,15 @@ export default function Footer() {
                   </Link>
                 </li>
               ))}
+              <li>
+  <Link
+    href="/admin"
+    className={`inline-flex items-center gap-1.5 rounded-sm text-[#E0FFC2]/60 transition-colors hover:text-[#E0FFC2] ${focusRing}`}
+  >
+    <Lock size={12} aria-hidden="true" />
+    Admin portal
+  </Link>
+</li>
             </ul>
           </nav>
         </div>
